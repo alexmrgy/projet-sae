@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Sauvegarde de partie du jeu Bytou (ne pas versionner)
+save.json
